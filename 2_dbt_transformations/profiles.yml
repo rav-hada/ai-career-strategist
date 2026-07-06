@@ -1,0 +1,9 @@
+# This file contains the exact connection string to your local DuckDB database.
+duckdb_profile:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # Because we run dbt from inside '2_dbt_transformations', 
+      # we go up one level (..) to access the 'data' folder
+      path: '../data/career_strategist.duckdb'

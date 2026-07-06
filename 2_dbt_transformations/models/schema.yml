@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_german_jobs
+    description: "Our final, enriched table containing live jobs and calculated salaries."
+    columns:
+      # RULE 1: We must always know what category the job belongs to.
+      # If the API starts returning weird categories, this test will fail.
+      - name: search_category
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Data Scientist', 'Data Analyst', 'Data Engineer', 'Machine Learning', 'Business Intelligence']
+              
+      # RULE 2: A job posting is useless to us if it doesn't have a title.
+      - name: job_title
+        tests:
+          - not_null
+
+      # RULE 3: Our string cleaning logic must never result in an empty location.
+      - name: clean_location
+        tests:
+          - not_null
+
+      # RULE 4: The most critical test. If our Baseline JOIN or our 
+      # Geographic COALESCE logic fails, this number becomes null.
+      # This test guarantees our ML model will always receive a valid number.
+      - name: predicted_base_salary_eur
+        tests:
+          - not_null

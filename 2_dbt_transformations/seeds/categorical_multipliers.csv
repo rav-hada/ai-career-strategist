@@ -1,0 +1,9 @@
+kategorie,auspraegung,multiplikator
+Bildung,Mit Hochschulabschluss,1.105
+Bildung,Ohne Hochschulabschluss,0.963
+Führung,Mit Personalverantwortung,1.127
+Führung,Ohne Personalverantwortung,0.955
+Unternehmen,1-50 Mitarbeitende,0.88
+Unternehmen,51-500 Mitarbeitende,0.974
+Unternehmen,501-5.000 Mitarbeitende,1.06
+Unternehmen,>5.000 Mitarbeitende,1.15

@@ -1,0 +1,18 @@
+# This file tells dbt that this folder is a valid project and where to find the seeds/models.
+name: 'german_job_market'
+version: '1.0.0'
+config-version: 2
+
+# This tells dbt which connection profile to use from the profiles.yml file
+profile: 'duckdb_profile'
+
+# Directory configuration
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"

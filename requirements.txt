@@ -1,0 +1,42 @@
+# AI Career Strategist -- consolidated dependencies.
+# Everything here runs locally; the only "external" pieces are one-time,
+# free model downloads (Hugging Face) -- no paid/cloud APIs are required.
+#
+# Also install Ollama separately (https://ollama.com) and pull a chat model,
+# e.g.:  ollama pull llama3   (or a smaller one:  ollama pull phi3)
+
+# --- Data ingestion & storage ---
+kagglehub
+pdfplumber
+duckdb==1.5.3
+pandas
+numpy
+requests
+
+# --- dbt transformation layer ---
+dbt-core
+dbt-duckdb
+
+# --- ML salary model ---
+scikit-learn
+joblib
+matplotlib
+
+# --- RAG / semantic matching ---
+chromadb==1.5.9
+sentence-transformers==5.6.0
+pymupdf
+
+# --- Offline translation (DE -> EN) ---
+# Primary path: local MarianMT model via transformers + sentencepiece (fully
+# offline after the first one-time download). Install sentencepiece to make
+# sure this path is always used instead of the network fallback below.
+transformers==5.12.1
+torch==2.12.1
+sentencepiece
+# Fallback only (calls out to Google Translate over the network -- used
+# automatically if transformers/sentencepiece aren't available):
+deep-translator==1.11.4
+
+# --- Frontend ---
+streamlit==1.58.0

@@ -1,0 +1,15 @@
+region_name,multiplier
+München,1.15
+Berlin,1.05
+Frankfurt,1.08
+Hamburg,1.06
+Stuttgart,1.07
+Köln,1.03
+Düsseldorf,1.04
+Bayern,1.02
+Nordrhein-Westfalen,0.98
+Baden-Württemberg,1.02
+Hessen,1.03
+Sachsen,0.85
+Deutschland,1.00
+Remote,1.00
