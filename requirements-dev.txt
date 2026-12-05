@@ -1,0 +1,6 @@
+# Verification/test environment for the benchmark and the test suite.
+# The app runtime keeps requirements.txt (Ollama, Streamlit, RAG stack).
+pytest==8.3.4
+numpy==1.24.3
+pandas==2.0.3
+scikit-learn==1.3.0

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img">
+<text x="380.0" y="44.0" font-size="30" fill="#1d1d1f" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Real salaries vs what each forecaster predicted</text>
+<text x="380.0" y="74.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Leave-one-out on the 27 real anchors - each predicted by a model that never saw it</text>
+<line x1="90.0" y1="349.9" x2="730.0" y2="349.9" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="124.7" y1="104.0" x2="124.7" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="356.9" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">25,000</text>
+<text x="124.7" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">25,000</text>
+<line x1="90.0" y1="311.5" x2="730.0" y2="311.5" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="219.2" y1="104.0" x2="219.2" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="318.5" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">50,000</text>
+<text x="219.2" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">50,000</text>
+<line x1="90.0" y1="273.1" x2="730.0" y2="273.1" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="313.8" y1="104.0" x2="313.8" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="280.1" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">75,000</text>
+<text x="313.8" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">75,000</text>
+<line x1="90.0" y1="234.7" x2="730.0" y2="234.7" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="408.3" y1="104.0" x2="408.3" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="241.7" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">100,000</text>
+<text x="408.3" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">100,000</text>
+<line x1="90.0" y1="196.3" x2="730.0" y2="196.3" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="502.8" y1="104.0" x2="502.8" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="203.3" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">125,000</text>
+<text x="502.8" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">125,000</text>
+<line x1="90.0" y1="157.9" x2="730.0" y2="157.9" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="597.4" y1="104.0" x2="597.4" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="164.9" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">150,000</text>
+<text x="597.4" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">150,000</text>
+<line x1="90.0" y1="119.5" x2="730.0" y2="119.5" stroke="#e5e5ea" stroke-width="1"/>
+<line x1="691.9" y1="104.0" x2="691.9" y2="364.0" stroke="#e5e5ea" stroke-width="1"/>
+<text x="80.0" y="126.5" font-size="22" fill="#6e6e73" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">175,000</text>
+<text x="691.9" y="396.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">175,000</text>
+<line x1="90.0" y1="364.0" x2="730.0" y2="104.0" stroke="#d2d2d7" stroke-width="1.5" stroke-dasharray="7 6"/>
+<circle cx="355.5" cy="267.5" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="271.9" cy="276.8" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="95.2" cy="318.5" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="253.3" cy="283.5" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="634.5" cy="176.2" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="285.8" cy="300.0" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="231.0" cy="295.5" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="331.1" cy="257.4" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="322.1" cy="303.0" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="389.4" cy="252.7" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="272.7" cy="268.4" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="524.2" cy="167.8" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="374.9" cy="268.9" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="124.4" cy="296.6" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="374.9" cy="268.9" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="367.0" cy="268.3" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="690.4" cy="180.5" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="569.1" cy="163.9" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="272.7" cy="271.7" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="127.1" cy="276.7" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="277.2" cy="294.3" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="322.1" cy="272.5" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="377.3" cy="268.6" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="377.3" cy="220.3" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="247.1" cy="275.8" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="672.4" cy="179.1" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="259.3" cy="292.2" r="6" fill="#0a84ff" opacity="0.75"/>
+<circle cx="355.5" cy="268.0" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="271.9" cy="276.0" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="95.2" cy="294.5" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="253.3" cy="285.5" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="634.5" cy="226.6" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="285.8" cy="298.7" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="231.0" cy="298.7" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="331.1" cy="259.5" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="322.1" cy="298.7" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="389.4" cy="246.8" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="272.7" cy="280.4" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="524.2" cy="226.6" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="374.9" cy="268.0" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="124.4" cy="284.5" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="374.9" cy="268.0" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="367.0" cy="268.0" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="690.4" cy="226.6" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="569.1" cy="212.3" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="272.7" cy="275.8" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="127.1" cy="288.4" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="277.2" cy="293.8" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="322.1" cy="280.4" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="377.3" cy="272.5" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="377.3" cy="234.8" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="247.1" cy="273.6" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="672.4" cy="226.6" r="6" fill="#ff9f0a" opacity="0.75"/>
+<circle cx="259.3" cy="293.8" r="6" fill="#ff9f0a" opacity="0.75"/>
+<line x1="90.0" y1="104.0" x2="90.0" y2="364.0" stroke="#d2d2d7" stroke-width="1.5"/>
+<line x1="90.0" y1="364.0" x2="730.0" y2="364.0" stroke="#d2d2d7" stroke-width="1.5"/>
+<circle cx="114.0" cy="126.0" r="8" fill="#0a84ff"/>
+<text x="132.0" y="134.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">model  (MAE EUR 15,427)</text>
+<circle cx="414.0" cy="126.0" r="8" fill="#ff9f0a"/>
+<text x="432.0" y="134.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">formula  (MAE EUR 19,932)</text>
+<text x="410.0" y="422.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">actual anchor salary (EUR, 2026 terms)  -&gt;  predicted (on the dashed line = perfect)</text>
+<text x="44.0" y="234.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif" transform="rotate(-90 44.0 234.0)">predicted EUR</text>
+</svg>

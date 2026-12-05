@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 564" width="760" height="564" role="img">
+<text x="380.0" y="44.0" font-size="30" fill="#1d1d1f" text-anchor="middle" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">What each factor is worth, model vs the report's own math</text>
+<text x="380.0" y="74.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">EUR change on the fixed base profile when only that factor moves</text>
+<rect x="320.0" y="92.0" width="18" height="18" rx="4" fill="#0a84ff"/>
+<text x="346.0" y="107.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">model says</text>
+<rect x="490.0" y="92.0" width="18" height="18" rx="4" fill="#ff9f0a" opacity="0.45"/>
+<text x="516.0" y="107.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">report formula implies</text>
+<line x1="600.0" y1="120.0" x2="600.0" y2="524.0" stroke="#d2d2d7" stroke-width="1.5"/>
+<text x="60.0" y="166.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Location: München vs national</text>
+<rect x="600.0" y="141.0" width="9.2" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="600.0" y="159.0" width="8.2" height="16" rx="3" fill="#0a84ff"/>
+<text x="618.2" y="172.0" font-size="22" fill="#0a84ff" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">+12,935</text>
+<text x="60.0" y="212.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Experience: 1-2 vs 3-5 years</text>
+<rect x="595.3" y="187.0" width="4.7" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="597.4" y="205.0" width="2.6" height="16" rx="3" fill="#0a84ff"/>
+<text x="588.0" y="218.0" font-size="22" fill="#0a84ff" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">-4,118</text>
+<text x="60.0" y="258.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Experience: 6-10 vs 3-5 years</text>
+<rect x="600.0" y="233.0" width="5.6" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="600.0" y="251.0" width="5.7" height="16" rx="3" fill="#0a84ff"/>
+<text x="615.7" y="264.0" font-size="22" fill="#0a84ff" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">+8,920</text>
+<text x="60.0" y="304.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Experience: 11-25 vs 3-5 years</text>
+<rect x="600.0" y="279.0" width="10.9" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="600.0" y="297.0" width="30.4" height="16" rx="3" fill="#0a84ff"/>
+<text x="640.4" y="310.0" font-size="22" fill="#0a84ff" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">+48,018</text>
+<text x="60.0" y="350.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">No degree vs degree</text>
+<rect x="594.1" y="325.0" width="5.9" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="593.3" y="343.0" width="6.7" height="16" rx="3" fill="#0a84ff"/>
+<text x="588.0" y="356.0" font-size="22" fill="#0a84ff" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">-10,596</text>
+<text x="60.0" y="396.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Leadership vs none</text>
+<rect x="600.0" y="371.0" width="8.2" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="600.0" y="389.0" width="11.1" height="16" rx="3" fill="#0a84ff"/>
+<text x="621.1" y="402.0" font-size="22" fill="#0a84ff" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">+17,580</text>
+<text x="60.0" y="442.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Company 1-50 vs 51-500</text>
+<rect x="595.6" y="417.0" width="4.4" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="592.0" y="435.0" width="8.0" height="16" rx="3" fill="#0a84ff"/>
+<text x="588.0" y="448.0" font-size="22" fill="#0a84ff" text-anchor="end" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">-12,630</text>
+<text x="60.0" y="488.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Company &gt;5,000 vs 51-500</text>
+<rect x="600.0" y="463.0" width="8.2" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="600.0" y="481.0" width="7.0" height="16" rx="3" fill="#0a84ff"/>
+<text x="617.0" y="494.0" font-size="22" fill="#0a84ff" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">+11,050</text>
+<text x="60.0" y="534.0" font-size="22" fill="#1d1d1f" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">Category: ML vs Data Scientist</text>
+<rect x="600.0" y="509.0" width="2.1" height="16" rx="3" fill="#ff9f0a" opacity="0.45"/>
+<rect x="600.0" y="527.0" width="4.5" height="16" rx="3" fill="#0a84ff"/>
+<text x="614.5" y="540.0" font-size="22" fill="#0a84ff" text-anchor="start" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">+7,166</text>
+<text x="380.0" y="552.0" font-size="22" fill="#6e6e73" text-anchor="middle" font-weight="normal" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif">EUR effect on the base profile's salary (model prediction contrast)</text>
+</svg>
