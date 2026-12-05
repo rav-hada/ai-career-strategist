@@ -52,7 +52,7 @@ def test_experience_mapping_rules():
 def test_employment_type_provenance():
     # The Stepstone report prices full-time roles only; the raw Kaggle
     # employment_type flags the part-time anchors (no guessing from salary
-    # size - neither part-time row is among the lowest salaries).
+    # size - the lower part-time row IS the lowest anchor of all).
     df = core.load_anchors()
     assert set(df["employment_type"].unique()) <= {"FT", "PT"}
     pt = df[df["employment_type"] == "PT"]

@@ -156,7 +156,8 @@ still leads on mean error (-6,878 ± 3,227 and -3,733 ± 1,939). Education is
 defaulted to degree; leadership/size come from keyword mapping. The
 3.5%/year inflation adjustment is an assumption. Two anchors are part-time
 per the Kaggle employment_type flag (EUR 17,210 and 57,376 in 2026 terms —
-neither among the two lowest salaries, which are full-time); they are kept,
+the lower of the two, EUR 17,210, is itself the lowest anchor in the whole
+set, and the second-lowest anchor, EUR 24,941, is full-time); they are kept,
 and the full-time-only comparison is above. For scale on squared error: the
 two lowest-salary anchors carry 18% of the comparator's and 20% of the
 model's squared error, and the 11-25-year bucket carries 65% of the

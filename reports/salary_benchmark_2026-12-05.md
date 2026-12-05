@@ -53,8 +53,9 @@ leave-one-out lets each twin's model see the other twin's salary;
 holding the pair out together, the edge is -4,281 ± 2,328 instead of -4,505 ± 2,303.
 Second: the Stepstone report prices full-time roles only, and two
 anchors are part-time (Kaggle employment_type PT: EUR 17,210 and 57,376 in
-2026 terms - neither is among the lowest salaries, which are
-full-time). Re-running leave-one-out on the 25 full-time anchors
+2026 terms - the lower of the two, EUR 17,210, is itself the lowest
+anchor in the whole set, and the second-lowest anchor is full-time).
+Re-running leave-one-out on the 25 full-time anchors
 only (the part-time rows leave the training folds too), the edge is
 -3,051 ± 2,576 (MAE EUR 16,030 vs 19,081), with median errors EUR 12,741 (model) vs 9,287
 (comparator) - same direction, smaller size.
@@ -196,8 +197,9 @@ the LOO errors are the data.
   production-faithful, and the committed production pkl is not used
   here because retraining is required per fold.
 - Two anchors are part-time (Kaggle employment_type PT: EUR 17,210 and
-  57,376 in 2026 terms - neither is among the two lowest salaries, which
-  are full-time). They are kept - dropping inconvenient rows is how
+  57,376 in 2026 terms - the lower of the two, EUR 17,210, is itself the
+  lowest anchor in the whole set, and the second-lowest anchor is
+  full-time). They are kept - dropping inconvenient rows is how
   benchmarks lie - and the full-time-only comparison is in the answer
   section. For scale on squared error: the two lowest-salary anchors
   carry 18% of the comparator's and 20% of the model's squared

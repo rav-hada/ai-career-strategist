@@ -314,8 +314,10 @@ def build_report(p, date_str):
     A("Second: the Stepstone report prices full-time roles only, and two")
     A("anchors are part-time (Kaggle employment_type PT: EUR %s and %s in"
       % tuple(_eur(s) for s in ft["part_time_salary_2026"]))
-    A("2026 terms - neither is among the lowest salaries, which are")
-    A("full-time). Re-running leave-one-out on the %d full-time anchors"
+    A("2026 terms - the lower of the two, EUR %s, is itself the lowest"
+      % _eur(min(ft["part_time_salary_2026"])))
+    A("anchor in the whole set, and the second-lowest anchor is full-time).")
+    A("Re-running leave-one-out on the %d full-time anchors"
       % ft["n"])
     A("only (the part-time rows leave the training folds too), the edge is")
     A("%s ± %s (MAE EUR %s vs %s), with median errors EUR %s (model) vs %s"
@@ -513,9 +515,10 @@ def build_report(p, date_str):
     fts = p["full_time_only"]["part_time_salary_2026"]
     A("- Two anchors are part-time (Kaggle employment_type PT: EUR %s and"
       % _eur(fts[0]))
-    A("  %s in 2026 terms - neither is among the two lowest salaries, which"
-      % _eur(fts[1]))
-    A("  are full-time). They are kept - dropping inconvenient rows is how")
+    A("  %s in 2026 terms - the lower of the two, EUR %s, is itself the"
+      % (_eur(fts[1]), _eur(min(fts))))
+    A("  lowest anchor in the whole set, and the second-lowest anchor is")
+    A("  full-time). They are kept - dropping inconvenient rows is how")
     A("  benchmarks lie - and the full-time-only comparison is in the answer")
     A("  section. For scale on squared error: the two lowest-salary anchors")
     A("  carry %s%% of the comparator's and %s%% of the model's squared"
