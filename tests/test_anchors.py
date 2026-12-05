@@ -49,6 +49,31 @@ def test_experience_mapping_rules():
             assert row["experience_level"] == code_to_bucket[row["experience_code_raw"]]
 
 
+def test_employment_type_provenance():
+    # The Stepstone report prices full-time roles only; the raw Kaggle
+    # employment_type flags the part-time anchors (no guessing from salary
+    # size - neither part-time row is among the lowest salaries).
+    df = core.load_anchors()
+    assert set(df["employment_type"].unique()) <= {"FT", "PT"}
+    pt = df[df["employment_type"] == "PT"]
+    assert len(pt) == 2
+    assert set(zip(pt["job_title"], pt["work_year"],
+                   pt["salary_eur_reported"])) == {
+        ("ML Engineer", 2020, 14000), ("Data Engineer", 2022, 50000)}
+
+
+def test_exact_duplicate_anchor_pair_is_known():
+    # One salary sits on two identical rows, so leave-one-out alone would
+    # let each twin's model see the other twin's salary; the benchmark also
+    # scores the pair held out together (see run_analysis / duplicate_pair).
+    df = core.load_anchors()
+    groups = core.exact_duplicate_groups(df)
+    assert len(groups) == 1
+    assert len(groups[0]) == 2
+    assert df.iloc[groups[0][0]]["salary_eur_reported"] == 76760
+    assert df.iloc[groups[0][1]]["salary_eur_reported"] == 76760
+
+
 def test_leadership_from_title_keywords():
     df = core.load_anchors()
     for _, row in df.iterrows():

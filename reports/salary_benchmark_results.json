@@ -29,6 +29,28 @@
     60589.21
   ],
   "anchors_median_2026": 77199.61,
+  "baseline_sensitivity": {
+    "0.9": {
+      "formula_mae": 22390.578607986186,
+      "model_mae": 15512.696852429517,
+      "paired": {
+        "losses": 9,
+        "mean_diff": -6877.881755556667,
+        "se": 3226.6587852124344,
+        "wins": 18
+      }
+    },
+    "1.1": {
+      "formula_mae": 19073.428333264335,
+      "model_mae": 15340.58848000248,
+      "paired": {
+        "losses": 12,
+        "mean_diff": -3732.8398532618526,
+        "se": 1939.4265374110275,
+        "wins": 15
+      }
+    }
+  },
   "bucket_counts": [
     10,
     8,
@@ -55,58 +77,108 @@
       22230.253798271435
     ]
   },
+  "city_contrast_sensitivity": {
+    "anchors_x_0_8": 28889.842292491274,
+    "anchors_x_1_2": -3019.2598399511626,
+    "as_committed": 12935.291226270114
+  },
+  "comparator_baselines": {
+    "Business Intelligence": 65000.0,
+    "Data Analyst": 62000.0,
+    "Data Engineer": 71000.0,
+    "Data Scientist": 74500.0,
+    "Machine Learning": 78000.0
+  },
   "contrasts": [
-    {
-      "factor": "Location: M\u00fcnchen vs national",
-      "formula_eur": 14467.876411735502,
-      "model_eur": 12935.291226270114
-    },
     {
       "factor": "Experience: 1-2 vs 3-5 years",
       "formula_eur": -7427.670223025001,
+      "model_additive_eur": -9766.625378439363,
       "model_eur": -4117.935492601784
     },
     {
       "factor": "Experience: 6-10 vs 3-5 years",
       "formula_eur": 8882.574699699995,
+      "model_additive_eur": 10433.282960969766,
       "model_eur": 8919.960782860115
     },
     {
       "factor": "Experience: 11-25 vs 3-5 years",
       "formula_eur": 17229.13196062499,
+      "model_additive_eur": 29959.192814803435,
       "model_eur": 48018.489689112874
     },
     {
       "factor": "No degree vs degree",
       "formula_eur": -9249.852324199994,
+      "model_additive_eur": -10518.092639366136,
       "model_eur": -10595.914126926393
     },
     {
       "factor": "Leadership vs none",
       "formula_eur": 12963.84435320001,
+      "model_additive_eur": 20909.54814259804,
       "model_eur": 17579.950435900304
     },
     {
       "factor": "Company 1-50 vs 51-500",
       "formula_eur": -6946.6853754999975,
+      "model_additive_eur": -15229.989660933963,
       "model_eur": -12629.842585827857
     },
     {
       "factor": "Company >5,000 vs 51-500",
       "formula_eur": 13006.559851999991,
+      "model_additive_eur": 9505.871787674201,
       "model_eur": 11049.560938553885
     },
     {
       "factor": "Category: ML vs Data Scientist",
       "formula_eur": 3381.5865265000175,
+      "model_additive_eur": -8137.6634544003755,
       "model_eur": 7165.966487934493
     }
   ],
+  "duplicate_pair": {
+    "groups": [
+      {
+        "rows": 2,
+        "salary_eur_2026": 91166.8
+      }
+    ],
+    "model_vs_formula_grouped": {
+      "losses": 15,
+      "mean_diff": -4281.12950040146,
+      "se": 2327.505558982067,
+      "wins": 12
+    }
+  },
   "environment": {
     "numpy": "1.24.3",
     "pandas": "2.0.3",
     "python": "3.11.14",
     "scikit_learn": "1.3.0"
+  },
+  "full_time_only": {
+    "mae": {
+      "formula": 19081.1758324028,
+      "model_interaction": 16030.442305774235
+    },
+    "median_ae": {
+      "formula": 9287.072153000001,
+      "model_interaction": 12740.701798463531
+    },
+    "n": 25,
+    "paired": {
+      "losses": 12,
+      "mean_diff": -3050.733526628567,
+      "se": 2576.231631248586,
+      "wins": 13
+    },
+    "part_time_salary_2026": [
+      17209.57,
+      57376.15
+    ]
   },
   "metrics": {
     "floor": {
@@ -144,11 +216,23 @@
       "se": 607.07693346668,
       "wins": 3
     },
+    "interaction_vs_additive": {
+      "losses": 11,
+      "mean_diff": -819.9610980463883,
+      "se": 1075.4709195548844,
+      "wins": 16
+    },
     "model_additive_vs_formula": {
       "losses": 12,
       "mean_diff": -3685.2628262308262,
       "se": 1968.2921171375797,
       "wins": 15
+    },
+    "model_no_override_vs_formula": {
+      "losses": 13,
+      "mean_diff": -3667.0139811912795,
+      "se": 2294.2333509305213,
+      "wins": 14
     },
     "model_vs_formula": {
       "losses": 15,
@@ -304,16 +388,21 @@
       62594.14436514446
     ]
   },
+  "rmse_shares": {
+    "formula": {
+      "bucket_11_25": 0.6481086556270451,
+      "two_lowest_anchors": 0.1813612478889964
+    },
+    "model_interaction": {
+      "bucket_11_25": 0.33119273451070874,
+      "two_lowest_anchors": 0.19955882267886288
+    }
+  },
   "scenarios": [
     {
       "formula_eur": 71979.48463549999,
       "label": "Data Scientist, 3-5 years, mid-size company, national",
       "model_eur": 75921.48014066146
-    },
-    {
-      "formula_eur": 86447.36104723549,
-      "label": "Same, but Munich",
-      "model_eur": 88856.77136693157
     },
     {
       "formula_eur": 130138.13016749998,

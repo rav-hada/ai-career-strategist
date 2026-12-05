@@ -56,6 +56,27 @@ def test_loo_model_deterministic(maps):
     assert np.array_equal(a, b)
 
 
+def test_grouped_holdout_blocks_twin_leakage(maps):
+    # One salary sits on two IDENTICAL anchor rows: standard leave-one-out
+    # lets each twin's model see the other twin's salary. The grouped
+    # holdout must block exactly that leakage.
+    anchors = core.load_anchors()
+    synthetic = core.synthesize(SMALL_SYNTH, 11, maps)
+    groups = core.exact_duplicate_groups(anchors)
+    assert len(groups) == 1 and len(groups[0]) == 2
+    i, j = groups[0]
+    absurd = anchors.copy()
+    absurd.loc[absurd.index[i], "salary_eur_2026"] = 5_000_000.0
+    std_normal = core.loo_predictions(anchors, synthetic, "model_interaction", maps)[j]
+    std_absurd = core.loo_predictions(absurd, synthetic, "model_interaction", maps)[j]
+    grp_normal = core.loo_predictions_grouped(
+        anchors, synthetic, "model_interaction", maps, groups)[j]
+    grp_absurd = core.loo_predictions_grouped(
+        absurd, synthetic, "model_interaction", maps, groups)[j]
+    assert abs(std_absurd - std_normal) > 5000.0   # the leak is real
+    assert abs(grp_absurd - grp_normal) < 1.0      # and the group blocks it
+
+
 def test_metrics_and_paired_hand_math():
     actual = np.array([100.0, 200.0])
     pred = np.array([90.0, 230.0])

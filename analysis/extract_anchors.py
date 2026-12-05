@@ -22,12 +22,15 @@ REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB_PATH = os.path.join(REPO, "data", "career_strategist.duckdb")
 OUT_PATH = os.path.join(REPO, "analysis", "data", "real_salary_anchors.csv")
 
-# EXACT query text used by 1_prepare_data.build_real_anchor_rows - identical
-# query, identical row order (DuckDB returns no-ORDER-BY results in a stable
-# order within one connection). Any divergence is caught by the row-wise
-# assertion below.
+# Same table and filter as 1_prepare_data.build_real_anchor_rows - identical
+# query plus ONE extra column (employment_type, the raw Kaggle contract type
+# FT/PT/CT/FL, carried for provenance: the Stepstone report prices full-time
+# roles only, so the benchmark flags the part-time anchors instead of guessing
+# from salary size). Identical row order; any divergence is caught by the
+# row-wise assertion below.
 _ANCHOR_QUERY = (
-    "SELECT job_title, experience_level, salary, company_size, work_year "
+    "SELECT job_title, experience_level, salary, company_size, work_year, "
+    "employment_type "
     "FROM global_salaries WHERE company_location = 'DE' AND salary_currency = 'EUR'"
 )
 
@@ -74,11 +77,12 @@ def main():
     df.insert(2, "salary_eur_reported", raw["salary"].values)
     df.insert(3, "experience_code_raw", raw["experience_level"].values)
     df.insert(4, "company_size_raw", raw["company_size"].values)
+    df.insert(5, "employment_type", raw["employment_type"].values)
     df = df.rename(columns={"final_salary_eur": "salary_eur_2026"})
     df = df[["job_title", "work_year", "salary_eur_reported",
              "salary_eur_2026", "experience_code_raw", "company_size_raw",
-             "search_category", "experience_level", "education",
-             "leadership", "company_size", "clean_location"]]
+             "employment_type", "search_category", "experience_level",
+             "education", "leadership", "company_size", "clean_location"]]
 
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     df.to_csv(OUT_PATH, index=False)

@@ -1,28 +1,28 @@
-job_title,work_year,salary_eur_reported,salary_eur_2026,experience_code_raw,company_size_raw,search_category,experience_level,education,leadership,company_size,clean_location
-Data Scientist,2020,70000,86047.87,MI,L,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Data Engineering Manager,2020,51999,63920.05,MI,S,Data Engineer,3 - 5 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,1-50 Mitarbeitende,N/A
-ML Engineer,2020,14000,17209.57,EN,S,Machine Learning,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
-Data Engineer,2020,48000,59004.26,EN,L,Data Engineer,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Principal Data Scientist,2020,130000,159803.19,SE,M,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
-Data Scientist,2020,55000,67609.04,EN,S,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
-Data Scientist,2020,43200,53103.83,EN,S,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
-Data Analytics Engineer,2021,67000,79574.98,SE,L,Data Engineer,6 - 10 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Data Science Consultant,2021,65000,77199.61,EN,S,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
-Machine Learning Engineer,2021,80000,95014.9,SE,L,Machine Learning,6 - 10 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Data Science Consultant,2021,54000,64135.06,EN,L,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Director of Data Science,2021,110000,130645.49,EX,M,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
-Data Scientist,2021,76760,91166.8,MI,L,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Machine Learning Engineer,2021,21000,24941.41,EN,M,Machine Learning,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
-Data Scientist,2021,76760,91166.8,MI,L,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Data Scientist,2021,75000,89076.47,MI,L,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Principal Data Scientist,2021,147000,174589.89,SE,M,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
-Director of Data Science,2021,120000,142522.36,EX,L,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Data Analyst,2021,54000,64135.06,SE,L,Data Analyst,6 - 10 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Data Scientist,2021,21600,25654.02,MI,S,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
-Data Engineer,2021,55000,65322.75,EN,M,Data Engineer,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
-Data Science Consultant,2021,65000,77199.61,EN,L,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Machine Learning Engineer,2022,80000,91801.84,MI,M,Machine Learning,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
-Lead Machine Learning Engineer,2022,80000,91801.84,SE,M,Machine Learning,6 - 10 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
-Data Engineer,2022,50000,57376.15,MI,L,Data Engineer,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
-Principal Data Scientist,2022,148000,169833.4,SE,M,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
-Data Engineer,2022,52800,60589.21,EN,M,Data Engineer,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
+job_title,work_year,salary_eur_reported,salary_eur_2026,experience_code_raw,company_size_raw,employment_type,search_category,experience_level,education,leadership,company_size,clean_location
+Data Scientist,2020,70000,86047.87,MI,L,FT,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Data Engineering Manager,2020,51999,63920.05,MI,S,FT,Data Engineer,3 - 5 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,1-50 Mitarbeitende,N/A
+ML Engineer,2020,14000,17209.57,EN,S,PT,Machine Learning,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
+Data Engineer,2020,48000,59004.26,EN,L,FT,Data Engineer,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Principal Data Scientist,2020,130000,159803.19,SE,M,FT,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
+Data Scientist,2020,55000,67609.04,EN,S,FT,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
+Data Scientist,2020,43200,53103.83,EN,S,FT,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
+Data Analytics Engineer,2021,67000,79574.98,SE,L,FT,Data Engineer,6 - 10 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Data Science Consultant,2021,65000,77199.61,EN,S,FT,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
+Machine Learning Engineer,2021,80000,95014.9,SE,L,FT,Machine Learning,6 - 10 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Data Science Consultant,2021,54000,64135.06,EN,L,FT,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Director of Data Science,2021,110000,130645.49,EX,M,FT,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
+Data Scientist,2021,76760,91166.8,MI,L,FT,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Machine Learning Engineer,2021,21000,24941.41,EN,M,FT,Machine Learning,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
+Data Scientist,2021,76760,91166.8,MI,L,FT,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Data Scientist,2021,75000,89076.47,MI,L,FT,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Principal Data Scientist,2021,147000,174589.89,SE,M,FT,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
+Director of Data Science,2021,120000,142522.36,EX,L,FT,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Data Analyst,2021,54000,64135.06,SE,L,FT,Data Analyst,6 - 10 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Data Scientist,2021,21600,25654.02,MI,S,FT,Data Scientist,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,1-50 Mitarbeitende,N/A
+Data Engineer,2021,55000,65322.75,EN,M,FT,Data Engineer,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
+Data Science Consultant,2021,65000,77199.61,EN,L,FT,Data Scientist,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Machine Learning Engineer,2022,80000,91801.84,MI,M,FT,Machine Learning,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A
+Lead Machine Learning Engineer,2022,80000,91801.84,SE,M,FT,Machine Learning,6 - 10 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
+Data Engineer,2022,50000,57376.15,MI,L,PT,Data Engineer,3 - 5 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,501-5.000 Mitarbeitende,N/A
+Principal Data Scientist,2022,148000,169833.4,SE,M,FT,Data Scientist,11 - 25 Jahre,Mit Hochschulabschluss,Mit Personalverantwortung,51-500 Mitarbeitende,N/A
+Data Engineer,2022,52800,60589.21,EN,M,FT,Data Engineer,1 - 2 Jahre,Mit Hochschulabschluss,Ohne Personalverantwortung,51-500 Mitarbeitende,N/A

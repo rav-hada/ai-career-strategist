@@ -36,12 +36,30 @@ def test_experience_contrasts_are_monotone(trained_world):
     assert junior < 0 < senior < principal
 
 
-def test_location_and_category_contrasts_positive(trained_world):
+def test_no_city_contrast_and_category_positive(trained_world):
+    # City contrasts are deliberately absent: "national" occurs only in the
+    # real anchors (never in the synthetic rows), so a city-vs-national
+    # model contrast mixes the synthetic city coefficient with a real-data
+    # offset in the national level - not identifiable from real data.
     maps, model = trained_world
+    factors = [c["factor"] for c in core.factor_contrasts(model, maps)]
+    assert not any("Location" in f for f in factors)
     rows = {c["factor"]: c for c in core.factor_contrasts(model, maps)}
-    assert rows["Location: München vs national"]["model_eur"] > 0
     assert rows["Category: ML vs Data Scientist"]["model_eur"] > 0
     assert rows["Leadership vs none"]["model_eur"] > 0
+
+
+def test_senior_tail_is_not_an_interaction_artifact():
+    # The additive model (no interaction) also reads the real principal
+    # salaries into a large 11-25-year effect - Gauge's finding that the
+    # edge is NOT "the interaction column".
+    maps = core.multiplier_maps(core.load_seeds())
+    synthetic = core.synthesize(2000, 7, maps)
+    additive = core.train_model(synthetic, core.load_anchors(),
+                                 use_interaction=False)
+    rows = {c["factor"]: c for c in core.factor_contrasts(additive, maps,
+                                                         use_interaction=False)}
+    assert rows["Experience: 11-25 vs 3-5 years"]["model_eur"] > 20000
 
 
 def test_no_degree_costs_money(trained_world):

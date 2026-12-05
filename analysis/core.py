@@ -7,11 +7,17 @@ Everything here regenerates from COMMITTED files only:
   salaries from the Kaggle dataset, mapped exactly like the pipeline does).
 
 Two honest facts shape this benchmark:
-1. The pipeline's synthetic training rows are MANUFACTURED from the formula
-   (baseline x multipliers + noise), so any in-sample or synthetic-test
-   accuracy for the model is circular. The only real check is the anchors.
-2. The anchors carry no city (Kaggle is country-level), so city multipliers
-   cannot be validated by real data here - stated in the report, not hidden.
+1. The pipeline's synthetic training rows are MANUFACTURED from the
+   comparator formula (baseline x multipliers + noise), so any in-sample or
+   synthetic-test accuracy for the model is circular. The only real check is
+   the anchors.
+2. The anchors carry no city (Kaggle is country-level), and their national
+   location ("N/A") never occurs in the synthetic rows - so no model
+   city-vs-national contrast is identifiable from real data: such a
+   contrast mixes the synthetic city coefficient with a real-data offset in
+   the national level. The contrast list below carries no location row; the
+   benchmark commits the anchor-scaling evidence and makes no model claim
+   about cities.
 
 The model variant mirrors production faithfully: same features, same one-hot
 + Ridge(alpha=1.0) design, same real-data weight (150), same interaction
@@ -209,6 +215,54 @@ def loo_predictions(anchors, synthetic, variant, maps):
     return np.array(preds)
 
 
+def loo_predictions_grouped(anchors, synthetic, variant, maps, groups):
+    """Leave-one-out predictions with exact-duplicate groups held out
+    TOGETHER: every group member is predicted by a model that saw no member
+    of its group, so the 'never saw it' claim holds for an anchor's full
+    twin set. Non-grouped rows keep their standard LOO predictions.
+    Closed-form variants never read other rows and pass through."""
+    preds = np.array(loo_predictions(anchors, synthetic, variant, maps),
+                     dtype=float)
+    if variant not in ("model_additive", "model_interaction"):
+        return preds
+    use_interaction = variant == "model_interaction"
+    for group in groups:
+        model = train_model(synthetic,
+                            anchors.drop(anchors.index[group]),
+                            use_interaction)
+        for i in group:
+            preds[i] = predict_one(model, anchors.iloc[i], use_interaction)
+    return preds
+
+
+def scaled_maps(maps, factor):
+    """The comparator world with every role baseline scaled by `factor` -
+    the sensitivity probe for the baselines being unsourced repo seeds."""
+    out = dict(maps)
+    out["base"] = {k: v * factor for k, v in maps["base"].items()}
+    return out
+
+
+def full_time_mask(anchors):
+    """True for full-time anchors (raw Kaggle employment_type; the Stepstone
+    report prices full-time roles only, so the benchmark flags rather than
+    guesses part-time rows from their salary size)."""
+    return anchors["employment_type"] == "FT"
+
+
+def exact_duplicate_groups(anchors):
+    """Row-index lists of EXACT duplicate anchors - the same salary on an
+    otherwise identical profile (every raw and mapped column equal). Standard
+    leave-one-out lets each twin's model see the other twin's salary, so the
+    benchmark also scores these groups held out together."""
+    cols = list(anchors.columns)
+    dup = anchors.duplicated(subset=cols, keep=False)
+    groups = []
+    for _, g in anchors[dup].groupby(cols, sort=False):
+        groups.append(list(g.index))
+    return groups
+
+
 def metrics(actual, pred):
     err = np.asarray(pred) - np.asarray(actual)
     return {
@@ -247,9 +301,17 @@ def profile_with(**overrides):
 
 def factor_contrasts(model, maps, use_interaction=True):
     """What each factor is worth in EUR, as model prediction contrasts on a
-    fixed profile - plus the formula's own implied deltas for comparison."""
+    fixed profile - plus the comparator formula's own implied deltas.
+
+    Deliberately NO location contrast: "N/A" (national) occurs only in the
+    27 real anchors, never in the synthetic rows, so a city-vs-national
+    model contrast is not identifiable from real data - it mixes the
+    synthetic city coefficient with a real-data offset in the national
+    level (run_analysis commits the anchor-scaling evidence: such a
+    contrast swings with the anchors' level, not with the city). Cities
+    stay comparator math only.
+    """
     contrasts = [
-        ("Location: München vs national", {"clean_location": "München"}),
         ("Experience: 1-2 vs 3-5 years", {"experience_level": "1 - 2 Jahre"}),
         ("Experience: 6-10 vs 3-5 years", {"experience_level": "6 - 10 Jahre"}),
         ("Experience: 11-25 vs 3-5 years", {"experience_level": "11 - 25 Jahre"}),
@@ -265,11 +327,7 @@ def factor_contrasts(model, maps, use_interaction=True):
     for label, overrides in contrasts:
         row = profile_with(**overrides)
         model_delta = predict_one(model, row, use_interaction) - base_pred
-        if "clean_location" in overrides:
-            geo = maps["city"][overrides["clean_location"]]
-            formula_delta = formula_salary(BASE_PROFILE, maps, geo=geo) - base_formula
-        else:
-            formula_delta = formula_salary(row, maps) - base_formula
+        formula_delta = formula_salary(row, maps) - base_formula
         rows.append({"factor": label,
                      "model_eur": float(model_delta),
                      "formula_eur": float(formula_delta)})

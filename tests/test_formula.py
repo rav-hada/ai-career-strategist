@@ -74,3 +74,16 @@ def test_seed_reconstruction_targets_follow_the_formula(maps):
     # drawn from N(0, 4500) - assert the difference is noise-sized, not a
     # math bug (a wrong multiplier would show up as a huge gap).
     assert abs(row["final_salary_eur"] - expected) < 5 * core.NOISE_SD
+
+
+def test_scaled_maps_touch_only_the_baselines(maps):
+    # The baseline-sensitivity probe: scale the unsourced role baselines,
+    # leave every other multiplier untouched, and never mutate the input.
+    sm = core.scaled_maps(maps, 0.9)
+    assert sm["base"]["Data Scientist"] == pytest.approx(74500 * 0.9)
+    assert sm["exp"] == maps["exp"]
+    assert sm["edu"] == maps["edu"]
+    assert sm["lead"] == maps["lead"]
+    assert sm["size"] == maps["size"]
+    assert sm["city"] == maps["city"]
+    assert maps["base"]["Data Scientist"] == 74500

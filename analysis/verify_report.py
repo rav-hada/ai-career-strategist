@@ -62,7 +62,8 @@ def main():
     p = old_json["paired"]["model_vs_formula"]
     checks += ["{:+,.0f}".format(p["mean_diff"]), "{:,.0f}".format(p["se"]),
                "%d wins" % p["wins"], "%d losses" % p["losses"]]
-    for key in ("model_additive_vs_formula", "formula_override_vs_raw"):
+    for key in ("model_additive_vs_formula", "formula_override_vs_raw",
+                "interaction_vs_additive", "model_no_override_vs_formula"):
         p = old_json["paired"][key]
         checks += ["{:+,.0f}".format(p["mean_diff"]), "{:,.0f}".format(p["se"])]
     bm = old_json["bucket_mae"]
@@ -72,9 +73,42 @@ def main():
                    "%d" % old_json["bucket_counts"][i]]
     for c in old_json["contrasts"]:
         checks += ["{:+,.0f}".format(c["model_eur"]),
-                   "{:+,.0f}".format(c["formula_eur"])]
+                   "{:+,.0f}".format(c["formula_eur"]),
+                   "{:+,.0f}".format(c["model_additive_eur"])]
     for s in old_json["scenarios"]:
         checks += ["{:,.0f}".format(s["formula_eur"]), "{:,.0f}".format(s["model_eur"])]
+
+    # The honest-cut and sensitivity claims the README carries.
+    ft = old_json["full_time_only"]
+    checks += ["{:+,.0f}".format(ft["paired"]["mean_diff"]),
+               "{:,.0f}".format(ft["paired"]["se"]),
+               "{:,.0f}".format(ft["mae"]["formula"]),
+               "{:,.0f}".format(ft["mae"]["model_interaction"]),
+               "{:,.0f}".format(ft["median_ae"]["formula"]),
+               "{:,.0f}".format(ft["median_ae"]["model_interaction"]),
+               "%d" % ft["n"]]
+    for s in ft["part_time_salary_2026"]:
+        checks += ["{:,.0f}".format(s)]
+    dp = old_json["duplicate_pair"]
+    for g in dp["groups"]:
+        checks += ["{:,.0f}".format(g["salary_eur_2026"]), "%d" % g["rows"]]
+    checks += ["{:+,.0f}".format(dp["model_vs_formula_grouped"]["mean_diff"]),
+               "{:,.0f}".format(dp["model_vs_formula_grouped"]["se"])]
+    for scale in sorted(old_json["baseline_sensitivity"]):
+        d = old_json["baseline_sensitivity"][scale]
+        checks += ["{:+,.0f}".format(d["paired"]["mean_diff"]),
+                   "{:,.0f}".format(d["paired"]["se"])]
+    rs = old_json["rmse_shares"]
+    for name in ("formula", "model_interaction"):
+        checks += ["{:.0f}%".format(100 * rs[name]["two_lowest_anchors"]),
+                   "{:.0f}%".format(100 * rs[name]["bucket_11_25"])]
+    cc = old_json["city_contrast_sensitivity"]
+    for key in ("as_committed", "anchors_x_0_8", "anchors_x_1_2"):
+        checks += ["{:+,.0f}".format(cc[key])]
+    cb = old_json["comparator_baselines"]
+    for name in ("Data Scientist", "Data Analyst", "Data Engineer",
+                 "Machine Learning", "Business Intelligence"):
+        checks += ["{:,.0f}".format(cb[name])]
 
     missing = [c for c in checks if c not in readme]
     if missing:
